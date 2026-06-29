@@ -1,0 +1,6 @@
+{
+  "name": "Monica",
+  "description": "A premium freelance and academic writing bidding platform with real-time dashboards and AI-powered bid assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
